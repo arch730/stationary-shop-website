@@ -1,0 +1,6 @@
+{
+  "name": "Sundry Goods",
+  "description": "Curated everyday stationery, books, botanical lotions, makeup sets, and hair accessories — desk & vanity, stocked for the week.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

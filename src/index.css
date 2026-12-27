@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E87A5D;
+  --color-success: #15503F;
+
+  --color-light-primary: #034435;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #245C4B;
+  --color-light-on-primary-container: #99D2BD;
+
+  --color-light-secondary: #9E4229;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FE8B6D;
+  --color-light-on-secondary-container: #75240E;
+
+  --color-light-tertiary: #5E2E28;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #7A443D;
+  --color-light-on-tertiary-container: #FEB5AB;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8FAF7;
+  --color-light-on-background: #191C1B;
+  --color-light-surface: #F8FAF7;
+  --color-light-surface-dim: #D9DAD8;
+  --color-light-surface-bright: #F8FAF7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F1;
+  --color-light-surface-container: #EDEEEB;
+  --color-light-surface-container-high: #E7E9E6;
+  --color-light-surface-container-highest: #E1E3E0;
+  --color-light-on-surface: #191C1B;
+  --color-light-surface-variant: #DCE5DF;
+  --color-light-on-surface-variant: #404945;
+  --color-light-outline: #707974;
+  --color-light-outline-variant: #BFC9C3;
+  --color-light-inverse-surface: #2E312F;
+  --color-light-inverse-on-surface: #F0F1EE;
+  --color-light-inverse-primary: #99D2BD;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Geologica", system-ui, sans-serif;
+  --font-body: "Geologica", system-ui, sans-serif;
+  --font-label: "Geologica", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    background-color: #F8FAF7;
+    color: #191C1B;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: "Geologica", system-ui, sans-serif;
+    background-color: #F8FAF7;
+    color: #191C1B;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drawer-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 180ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-sheet-up {
+  animation: sheet-up 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 180ms ease-out forwards;
+}
+
+.animate-drawer-right {
+  animation: drawer-right 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
